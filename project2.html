@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Job Application Form</title>
+</head>
+<body>
+    <form>
+        <h1>Job Application : Senior Web Developer</h1>
+        <p>Thank you for your interest in joining our team. please fill out the application below.</p>
+        <hr>
+
+        <h2>Personal Information</h2>
+
+        <label for="fname">Full Name:</label>
+        <input type="text" id="fname" name="fullname" placeholder="Eg : John Doe" required>
+        <br><br>
+
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="useremail" placeholder="Eg :name@gmail.com">
+        <br><br>
+
+        <label for="phone">Phone Number:</label>
+        <input type="tel" id="phone" name="userphone" placeholder="Eg : +1234567890">
+        <br><br>
+
+        <label for="linkedin">LinkedIn Profile:</label>
+        <input type="url" id="linkedin" name="linkedin" placeholder="Eg : https://www.linkedin.com/in/yourprofile">
+        <br><br>
+
+        <hr>
+        <h2>Professional Details </h2>
+
+        <label for="resume">Upload your Resume (Pdf or Docs):</label>
+        <input type="file" id="resume" name="resume" accept=".pdf, .doc, .docx">
+        <br><br>
+
+        <label for ="Cover Address">Cover Address:</label>
+        <br>
+        <textarea id="Cover Address" name="Cover Address" rows="4" cols="80" placeholder="Write your cover address here..."></textarea>
+        <br><br>
+
+        <label for="experience">Years of Experience:</label>
+        <input type="number" id="experience" name="experience" min="0" max="50" placeholder="Eg : 5">
+        <br><br>
+
+        <label for ="possible start date"> Earlier Possible Start Date:</label>
+        <input type="date" id="possible start date" name="possible start date">
+        <br><br>
+
+        <hr>
+        <h2>Skills & Availability</h2>
+
+        <p>Primary Skillset (choose one ):</p>
+
+        <label for ="Frontent"> Frontend Developer</label>
+        <input type="radio" id ="Frontent" name="primaryskill" value =" Frontent Developer">
+        <br>
+
+        <label for ="Backend"> Backend Developer</label>
+        <input type="radio" id ="Backend" name="primaryskill" value =" Backend Developer">
+        <br>
+
+        <label for ="Fullstack"> Fullstack Developer</label>
+        <input type="radio" id ="Fullstack" name="primaryskill" value =" Fullstack Developer">
+        <br><br>
+
+        <p>Additional Skills (select all that apply):</p>
+
+        <label for ="React"> React</label>
+        <input type="checkbox" id ="React" name="skills" value =" React">
+        <br>
+
+        <label for ="Node.js"> Node.js</label>
+        <input type="checkbox" id ="Node.js" name="skills" value =" Node.js">
+        <br>
+
+        <label for="Datebase Management"> Database Management</label>
+        <input type="checkbox" id="Datebase Management" name="skills" value =" Datebase Management">
+        <br>
+
+        <label for="cloud"> Cloud/Devops</label>
+        <input type="checkbox" id="cloud" name="skills" value =" cloud">
+        <br>
+
+        <p>Prefferd Work Type :</p>
+        <select id="worktype" name="worktype">
+            <option value="onsite">Onsite</option>
+            <option value="remote">Remote</option>
+            <option value="hybrid">Hybrid</option>
+        </select>
+        <br><br>
+        
+        <hr>
+
+        <h2>Final Confirmation</h2>
+
+        <label for ="terms"> I am legally authorized in this company </label>
+        <input type="checkbox" id ="terms" name="terms" value =" terms">
+        <br><br>
+
+        <p>How Did You Hear About This ?</p>
+
+        <label for="hearabout"> Please specify :</label>
+        <input type="text" id="hearabout" name="hearabout" placeholder="Eg : LinkedIn, Indeed, Referral etc">
+        <br><br>
+
+        <button type="submit">Submit Application</button>
+        <button type="reset">Reset</button>
+
+
+    </form>
+</body>
+</html>
